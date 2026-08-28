@@ -69,7 +69,7 @@
 
 ```bash
 # 1. Clone repo
-git clone [https://github.com/sachinsshastri7-boop/zero-bin.git](https://github.com/sachinsshastri7-boop/zero-bin.git)
+git clone [https://github.com/RiteshReddy568/zero-bin](https://github.com/RiteshReddy568/zero-bin)
 cd zero-bin
 
 # 2. Install dependencies
